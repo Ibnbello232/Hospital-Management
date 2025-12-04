@@ -1,0 +1,118 @@
+:root {
+  --primary: #1877f2;        /* Facebook-like blue */
+  --bg: #f0f2f5;
+  --card-bg: #fff;
+  --text: #1c1e21;
+  --muted: #65676b;
+  --border: #dfe3e8;
+  --radius: 8px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.role-wrapper {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 32px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+}
+
+.role-card {
+  justify-self: end;
+  max-width: 480px;
+}
+
+.brand {
+  font-size: 56px;
+  color: var(--primary);
+  margin: 0 0 12px 0;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.tagline {
+  font-size: 20px;
+  color: var(--text);
+  margin: 0;
+}
+
+.login-card {
+  justify-self: start;
+  width: 360px;
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 20px;
+  border: 1px solid var(--border);
+}
+
+.login-title {
+  margin: 0 0 16px 0;
+  font-size: 24px;
+}
+
+.role-buttons {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.role-btn {
+  height: 48px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  font-weight: 600;
+  cursor: pointer;
+  transition: box-shadow 0.12s ease, transform 0.03s ease, background 0.2s ease;
+}
+
+.role-btn:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transform: translateY(-1px);
+}
+
+.role-btn:active {
+  transform: translateY(0);
+}
+
+.role-btn.doctor { border-color: #b5d4ff; }
+.role-btn.patient { border-color: #b7e1c6; }
+.role-btn.nurse { border-color: #ffe3a1; }
+.role-btn.admin { border-color: #ffb3b3; }
+
+.info-note {
+  margin-top: 12px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .role-wrapper {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 24px 16px;
+  }
+  .role-card {
+    justify-self: center;
+    text-align: center;
+  }
+  .login-card {
+    justify-self: center;
+    width: 100%;
+    max-width: 360px;
+  }
+}

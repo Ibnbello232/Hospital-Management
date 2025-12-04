@@ -1,0 +1,124 @@
+/* ===== Global Reset & Base Styles ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #1c1e21;
+  line-height: 1.5;
+}
+
+/* ===== Utility Classes ===== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+/* ===== Button Base Style ===== */
+button {
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== Role Button Variants ===== */
+.role-btn {
+  height: 48px;
+  border-radius: 6px;
+  border: 1px solid #dfe3e8;
+  background: #fff;
+  color: #1c1e21;
+  font-weight: 600;
+  transition: box-shadow 0.12s ease, transform 0.03s ease, background 0.2s ease;
+}
+
+.role-btn:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+.role-btn:active {
+  transform: translateY(0);
+}
+
+.role-btn.doctor {
+  border-color: #b5d4ff;
+}
+
+.role-btn.patient {
+  border-color: #b7e1c6;
+}
+
+.role-btn.nurse {
+  border-color: #ffe3a1;
+}
+
+.role-btn.admin {
+  border-color: #ffb3b3;
+}
+
+/* ===== Dashboard Card Style ===== */
+.card {
+  background: #fff;
+  border: 1px solid #dfe3e8;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  font-weight: 500;
+}
+
+/* ===== Page Title ===== */
+.title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* ===== Responsive Layout ===== */
+@media (max-width: 768px) {
+  .container {
+    padding: 16px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .role-btn {
+    font-size: 14px;
+    height: 44px;
+  }
+}
